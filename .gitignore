@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+*.env
+keys.env
+
+# ConnectOnion
+.co/
+
+# Reports (generated output)
+FoundingTeam/report.md
+
+# Node
+ui/node_modules/
+ui/dist/
+
+# Vite cache
+ui/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

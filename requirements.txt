@@ -1,0 +1,4 @@
+fastapi==0.135.2
+uvicorn==0.42.0
+connectonion==0.8.8
+pydantic==2.12.4
